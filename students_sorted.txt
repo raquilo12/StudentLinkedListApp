@@ -1,0 +1,5 @@
+University of Northeast Dallas - Sorted Student Roster
+Name | Address | GPA
+Avery | 123 Oak st | 3.90
+Bella | 45 Pine Ave | 3.75
+Caleb | 9 Cedar Ct | 3.10
